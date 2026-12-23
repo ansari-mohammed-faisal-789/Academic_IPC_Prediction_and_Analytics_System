@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IPC Prediction System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="title">
+            <span class="law-symbol">⚖</span>
+            <div>
+                <h1>IPC Prediction System</h1>
+                <p>AI-Assisted Complaint Analysis</p>
+            </div>
+        </div>
+
+        <div id="backendStatus">Checking backend...</div>
+    </header>
+
+    <nav class="navbar">
+        <a href="index.html" class="active">Predict</a>
+        <a href="analytics.html">Analytics</a>
+        <a href="history.html">History</a>
+        <a href="feedback.html">Feedback</a>
+    </nav>
+
+    <main>
+
+        <!-- COMPLAINT INPUT -->
+        <section class="card">
+
+            <h2>Enter Complaint</h2>
+
+            <textarea
+                id="complaint"
+                placeholder="Describe the incident..."
+            ></textarea>
+
+            <button id="predictButton" onclick="predict()">
+                ANALYZE COMPLAINT
+            </button>
+
+            <p id="error"></p>
+
+        </section>
+
+
+        <!-- PREDICTION RESULT -->
+        <section id="result" class="card hidden">
+
+            <h2>Prediction Result</h2>
+
+            <div class="main-result">
+
+                <div>
+                    <span>Predicted IPC</span>
+                    <strong id="ipc">—</strong>
+                </div>
+
+                <div>
+                    <span>Offense</span>
+                    <strong id="offense">—</strong>
+                </div>
+
+            </div>
+
+
+            <!-- CONFIDENCE -->
+            <div class="confidence">
+
+                <div class="row">
+                    <span>Model Confidence</span>
+                    <strong id="confidence">0%</strong>
+                </div>
+
+                <div class="progress">
+                    <div id="confidenceBar" class="progress-fill"></div>
+                </div>
+
+            </div>
+
+
+            <!-- LEGAL DETAILS -->
+            <div class="legal-grid">
+
+                <div class="legal-item">
+                    <span>IPC Section</span>
+                    <strong id="section">—</strong>
+                </div>
+
+                <div class="legal-item">
+                    <span>Bail Status</span>
+                    <strong id="bailable">—</strong>
+                </div>
+
+                <div class="legal-item">
+                    <span>Cognizable</span>
+                    <strong id="cognizable">—</strong>
+                </div>
+
+                <div class="legal-item">
+                    <span>Court</span>
+                    <strong id="court">—</strong>
+                </div>
+
+            </div>
+
+
+            <!-- PUNISHMENT -->
+            <div class="punishment">
+                <span>Punishment</span>
+                <strong id="punishment">—</strong>
+            </div>
+
+
+            <!-- PROCESSED COMPLAINT -->
+            <div class="processed">
+                <span>Processed Complaint</span>
+                <p id="processed">—</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        IPC Prediction & Analytics System
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>History | IPC Prediction System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="title">
+            <span class="law-symbol">⚖</span>
+            <div>
+                <h1>IPC Prediction System</h1>
+                <p>AI-Assisted Complaint Analysis</p>
+            </div>
+        </div>
+
+        <div id="backendStatus">Checking backend...</div>
+    </header>
+
+    <nav class="navbar">
+        <a href="index.html">Predict</a>
+        <a href="analytics.html">Analytics</a>
+        <a href="history.html" class="active">History</a>
+        <a href="feedback.html">Feedback</a>
+    </nav>
+
+    <main>
+
+        <section class="card">
+
+            <div class="section-header">
+
+                <div>
+                    <h2>Prediction History</h2>
+                    <p>Previously analyzed complaints</p>
+                </div>
+
+                <button class="refresh" onclick="loadHistory()">
+                    Refresh
+                </button>
+
+            </div>
+
+            <div id="history" class="history-container">
+                Loading prediction history...
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        IPC Prediction & Analytics System
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
