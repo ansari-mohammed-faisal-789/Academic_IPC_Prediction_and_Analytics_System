@@ -91,7 +91,41 @@ header {
 
     padding: 7px 10px;
 }
+/* =====================================================
+   NAVBAR
+   ===================================================== */
 
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0;
+
+    background: rgba(0, 0, 0, 0.92);
+    border-top: 1px solid #333;
+    border-bottom: 2px solid #777;
+}
+
+.navbar a {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+
+    padding: 16px 28px;
+
+    transition: all 0.2s ease;
+}
+
+.navbar a:hover {
+    background: #333;
+    color: white;
+}
+
+.navbar a.active {
+    background: #fff;
+    color: #000;
+}
 
 /* =====================================================
    MAIN
